@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DealRadar: offerte e occasioni selezionate.">
+  <title>DealRadar | Offerte e occasioni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><span class="logo">D</span> DealRadar</a>
+    <span class="tag">OFFerte selezionate</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">RISPARMIA IN MODO INTELLIGENTE</p>
+      <h1>Le occasioni migliori,<br><em>in un solo posto.</em></h1>
+      <p class="intro">Una selezione di offerte da fonti autorizzate. Controlla sempre prezzo e condizioni sul sito del venditore.</p>
+      <div class="search-wrap"><input id="search" type="search" placeholder="Cerca un prodotto o una categoria…" aria-label="Cerca offerte"></div>
+    </section>
+    <section class="section-head">
+      <div><p class="eyebrow">AGGIORNAMENTI</p><h2>Ultime offerte</h2></div>
+      <span id="count" class="count">0 offerte</span>
+    </section>
+    <section id="offers" class="offers" aria-live="polite">
+      <div class="empty"><div class="empty-icon">✦</div><h3>Stiamo preparando le prime occasioni</h3><p>Le offerte compariranno qui quando collegheremo le fonti autorizzate.</p></div>
+    </section>
+    <p class="disclaimer">Trasparenza: alcuni collegamenti potrebbero diventare link affiliati. In tal caso sarà indicato chiaramente. Prezzi e disponibilità possono cambiare: verifica sempre sul negozio.</p>
+  </main>
+  <footer><span>© <span id="year"></span> DealRadar</span><span>Offerte da verificare sul sito del venditore</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
